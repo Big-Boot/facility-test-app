@@ -3,6 +3,8 @@ repositories:
   primary: "github.com/Big-Boot/facility-test-app"
   related: []
 environment:
+  secrets:
+    - ANTHROPIC_API_KEY
   start: "npm start"
   ready: "curl -fsS http://localhost:3000/health"
   services:
