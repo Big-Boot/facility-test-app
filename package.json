@@ -1,0 +1,14 @@
+{
+  "name": "facility-test-app",
+  "version": "1.0.0",
+  "description": "Minimal web app for trying Facility kickstart and stories.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}
