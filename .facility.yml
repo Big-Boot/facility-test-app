@@ -5,7 +5,8 @@ repositories:
 environment:
   secrets:
     - ANTHROPIC_API_KEY
-  start: "npm start"
+  # start must return: skip if the app already answers, otherwise launch it detached.
+  start: "curl -fsS http://localhost:3000/health >/dev/null 2>&1 || nohup npm start >/workspace/.facility/app.log 2>&1 </dev/null &"
   ready: "curl -fsS http://localhost:3000/health"
   services:
     app:
