@@ -1,0 +1,12 @@
+version: 1
+repositories:
+  primary: "github.com/Big-Boot/facility-test-app"
+  related: []
+environment:
+  start: "npm start"
+  ready: "curl -fsS http://localhost:3000/health"
+  services:
+    app:
+      port: 3000
+      protocol: http
+      websocket: true
